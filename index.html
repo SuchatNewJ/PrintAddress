@@ -273,7 +273,7 @@ details.cfg .body{padding:10px 0 0}
         </div>
 
         <label class="chk" id="lbBill"><input type="checkbox" id="cBill"><span>📄 มีบิลในกล่อง</span></label>
-        <label class="chk danger" id="lbFrag"><input type="checkbox" id="cFrag"><span>⚠️ ระวังสินค้าแตกหัก !! (แดงตัวใหญ่)</span></label>
+        <label class="chk danger" id="lbFrag"><input type="checkbox" id="cFrag"><span>⚠️ ระวังสินค้าแตกหัก!! (แดงตัวใหญ่)</span></label>
 
         <div class="po" id="poBox" style="display:none">
           <label class="f">เลข PO <span style="font-weight:400">— ศรีตรัง สกลนคร เท่านั้น</span></label>
@@ -469,7 +469,7 @@ function labelHTML(r, mode){
   const frag = $("#cFrag").checked ? `
     <div class="mk mk-frag">
       <div class="ic">⚠️</div>
-      <div><div class="t">ระวังสินค้าแตกหัก !!</div><span class="s">FRAGILE</span></div>
+      <div><div class="t">ระวังสินค้าแตกหัก!!</div><span class="s">FRAGILE</span></div>
     </div>` : "";
 
   const marks = (bill||po||frag) ? `<div class="marks">${bill}${po}${frag}</div>` : "";
